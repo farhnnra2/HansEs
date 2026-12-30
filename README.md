@@ -142,7 +142,7 @@ HansEs/
 ## Ekosistem Hans
 
 - **HansGo** — Belajar bahasa Jepang dari nol: [https://hans-go.vercel.app/](https://hans-go.vercel.app/)
-- **HansEs** — Belajar bahasa Spanyol dari nol
+- **HansEs** — Belajar bahasa Spanyol dari nol: [https://hans-es.vercel.app/](https://hans-es.vercel.app/)
 
 ---
 
