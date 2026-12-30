@@ -1,0 +1,6 @@
+{
+  "name": "HansEs",
+  "description": "Belajar bahasa Spanyol dari nol berbahasa Indonesia untuk pemula dengan panduan pelafalan, kosakata bertema, grammar dasar, penerjemah ID-ES, flashcard SRS, dan kuis interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
